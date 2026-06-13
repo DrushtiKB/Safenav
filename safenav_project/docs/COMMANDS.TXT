@@ -1,0 +1,2 @@
+to run python files from modul safenav_engine 
+python -m safenav_engine.test_engine
